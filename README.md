@@ -1,1 +1,0 @@
-# danganronpa-date-simulator
